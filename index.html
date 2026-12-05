@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#164b83">
+<title>Para Chaila | Un día especial ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#a9d8ff;--deep:#082342;--pink:#f6a9c1;--glass:rgba(255,255,255,.12);--line:rgba(255,255,255,.23)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:#fff;min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 0%,#78bfff 0%,#2769aa 38%,#10365f 72%,#06172d 100%);background-attachment:fixed}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.45;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(rgba(255,255,255,.8) 1px,transparent 1.5px);background-size:83px 83px,127px 127px;background-position:0 0,42px 55px;z-index:0}
+main,section,footer{position:relative;z-index:1}
+section{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:76px 20px;text-align:center;scroll-margin-top:20px}
+.wrap{width:min(760px,100%)}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:#d8edff;margin-bottom:14px}
+h1{font-size:clamp(3.6rem,12vw,6.5rem);line-height:1.02;margin:4px 0 14px;text-shadow:0 5px 28px #06264b66}
+h2{font-size:clamp(1.65rem,5vw,2.45rem);margin-bottom:16px;font-weight:500}
+p{font-size:1.03rem;line-height:1.9;color:#edf6ff}
+.lead{font-size:clamp(1rem,3vw,1.18rem);max-width:600px;margin:0 auto}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,5vw,42px);backdrop-filter:blur(15px);box-shadow:0 20px 60px #03172d40}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid #ffffff55;border-radius:999px;padding:14px 25px;margin-top:25px;background:linear-gradient(135deg,#f6a9c1,#e982a6);color:#183451;font:600 1rem 'DM Sans',sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 9px 25px #03172d45;transition:transform .2s,filter .2s}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn.secondary{background:#ffffff17;color:white;border-color:#ffffff55}
+.small-note{font-size:.82rem;color:#d7eaff;margin-top:16px}
+.down{display:block;margin-top:30px;color:#e4f3ff;text-decoration:none;font-size:.9rem;opacity:.85}
+#mensaje,#meses,#regalo{display:none}
+#inicio{display:none}
+#portada{min-height:100svh;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 15%,rgba(207,235,255,.34),transparent 48%)}
+#portada:after{content:"✿";position:absolute;right:8%;top:12%;font-size:clamp(4rem,14vw,9rem);color:#d9edff22;transform:rotate(18deg);pointer-events:none}
+.portada-card{position:relative;z-index:1;width:min(680px,100%)}
+.portada-kicker{font-size:.75rem;letter-spacing:.24em;text-transform:uppercase;color:#d9edff;margin-bottom:15px}
+.portada-title{font-size:clamp(3.8rem,13vw,7rem);line-height:1.02;margin:8px 0 18px}
+.portada-message{max-width:540px;margin:0 auto}
+.portada-date{display:inline-block;margin-top:20px;padding:9px 15px;border:1px solid #ffffff40;border-radius:999px;color:#e4f3ff;font-size:.85rem}
+.heartline{font-size:1.45rem;letter-spacing:.55rem;margin:12px 0 18px;color:#d9edff}
+@media(max-width:520px){#portada{padding:35px 16px}.portada-card .glass{padding:30px 22px}}
+.fade{animation:fade .8s ease both}@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.photo-frame{position:relative;width:min(440px,100%);margin:0 auto 28px}
+.photo{display:block;width:100%;height:min(62vh,510px);object-fit:cover;border-radius:22px;border:4px solid #ffffff42;box-shadow:0 18px 45px #03172d70}
+.photo.landscape{height:auto;max-height:350px;object-fit:cover}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:43px;height:43px;border:1px solid #ffffff66;border-radius:50%;background:#08234299;color:white;font-size:1.35rem;cursor:pointer;backdrop-filter:blur(8px)}
+.arrow.left{left:12px}.arrow.right{right:12px}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:15px}.dot{width:7px;height:7px;border-radius:50%;background:#ffffff55}.dot.active{background:#fff;width:21px;border-radius:9px}
+.divider{width:72px;height:1px;background:#ffffff70;margin:24px auto}
+.tulip{font-size:1.6rem;letter-spacing:8px;margin:12px 0 20px}
+.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:28px auto 0;max-width:570px}
+.unit{padding:17px 8px;background:#ffffff13;border:1px solid #ffffff2d;border-radius:18px}
+.unit strong{display:block;font-size:clamp(1.7rem,6vw,2.65rem);font-weight:600;font-variant-numeric:tabular-nums}
+.unit span{font-size:.78rem;color:#d8edff}
+.gift-icon{font-size:3.2rem;margin-bottom:10px;display:block;filter:drop-shadow(0 8px 15px #06172d55)}
+.gift-amount{font-size:clamp(2rem,8vw,3.6rem);color:#fff;font-weight:600;margin:12px 0}
+footer{text-align:center;padding:35px 20px 55px;color:#d3e8fb;font-size:.82rem}
+.petal{position:fixed;top:-40px;z-index:3;pointer-events:none;color:#b8dcff;text-shadow:0 2px 9px #fff8;animation:fall linear forwards;opacity:.9}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(540deg);opacity:0}}
+@media(max-width:520px){section{padding:60px 16px}.glass{border-radius:23px}.timer{gap:7px}.unit{padding:14px 4px}.unit span{font-size:.7rem}.photo{height:55vh}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<section id="portada">
+ <div class="portada-card fade">
+  <div class="portada-kicker">Hoy el día es tuyo</div>
+  <div class="heartline">♡　✿　♡</div>
+  <h1 class="script portada-title">¡Feliz cumpleaños,<br>Chaila!</h1>
+  <div class="glass">
+   <p class="lead portada-message">Hoy quiero celebrar que existes y lo bonito que ha sido coincidir contigo. Daría mucho por poder abrazarte en persona, pero mientras llega ese momento preparé esta pequeña sorpresa para que sientas cuánto te quiero.</p>
+   <div class="divider"></div>
+   <p class="lead portada-message">Además, el día 6 tiene otro significado para nosotros: cumplimos medio año juntos. Por eso reuní aquí recuerdos y palabras que hablan de lo feliz que me hace compartir esta historia contigo.</p>
+   <div class="portada-date">6 de diciembre · Tu día especial 🩵</div>
+   <br>
+   <button class="btn" onclick="entrarAlRegalo()">Comenzar mi sorpresa 🩵</button>
+   <div class="small-note">Cada detalle de esta sorpresa lleva un pedacito de mi cariño.</div>
+  </div>
+ </div>
+</section>
+<section id="inicio">
+ <div class="wrap fade">
+  <div class="eyebrow">Dos motivos para sonreír</div>
+  <h1 class="script">Para ti, Chaila <span style="font-family:serif;font-size:.48em">♡</span></h1>
+  <div class="tulip">✿　🩵　✿</div>
+  <div class="glass">
+   <p class="lead">Este 6 de diciembre celebro tu cumpleaños y también los seis meses desde que comenzó esta aventura tan nuestra. Qué bonito que ambas fechas compartan el mismo día.</p>
+   <button class="btn" onclick="abrirSorpresa()">Tengo algo para ti 🩵</button>
+   <div class="small-note">Quisiera que estas palabras te acompañen y te hagan sentir cerquita de mí.</div>
+  </div>
+  <a class="down" href="#mensaje">Una pequeña sorpresa ↓</a>
+ </div>
+</section>
+
+<section id="mensaje">
+ <div class="wrap glass fade">
+  <div class="eyebrow">Hoy quiero celebrarte</div>
+  <h2 class="script" style="font-size:clamp(3rem,10vw,5rem)">Todo lo bonito para ti</h2>
+  <p>Si pudiera pedir algo para hoy, sería compartir este cumpleaños contigo: verte disfrutar, escuchar tus risas y llenar el día de recuerdos juntos. Por ahora te acompaño con estas palabras y con todo el cariño que te tengo.</p>
+  <div class="divider"></div>
+  <p>Me encanta todo lo que hemos descubierto el uno del otro en este tiempo. Para este nuevo año de vida deseo que encuentres oportunidades hermosas, días tranquilos, mucha salud y razones inesperadas para estar feliz.</p>
+  <p style="margin-top:17px">Que hoy recibas mucho amor, apapachos y sorpresas bonitas. Te mando un abrazo de esos que duran bastante y que guardan todo lo que a veces no cabe en un mensaje.</p>
+  <p class="script" style="font-size:2.7rem;margin-top:16px;color:#d9edff">Te quiero muchísimo. ❤️</p>
+  <button class="btn secondary" onclick="mostrarGaleria()">Nuestros recuerdos 📷</button>
+ </div>
+</section>
+
+<section id="galeria" style="display:none">
+ <div class="wrap glass fade">
+  <div class="eyebrow">Un pedacito de nosotros</div>
+  <h2>Momentos que guardo conmigo</h2>
+  <div class="photo-frame">
+   <button class="arrow left" aria-label="Foto anterior" onclick="cambiarFoto(-1)">‹</button>
+   <img class="photo" id="fotoCarrusel" src="foto1.jpg" alt="Un recuerdo juntos">
+   <button class="arrow right" aria-label="Foto siguiente" onclick="cambiarFoto(1)">›</button>
+  </div>
+  <div class="dots" id="puntos" aria-label="Indicador de fotografías"></div>
+  <p class="small-note">Estas imágenes son pequeñas ventanas a lo que hemos compartido; todavía nos esperan un montón de historias.</p>
+  <button class="btn secondary" onclick="mostrarMeses()">Nuestro tiempo juntos 🩵</button>
+ </div>
+</section>
+
+<section id="meses" style="display:none">
+ <div class="wrap glass fade">
+  <img src="fotos.jpg" class="photo landscape" alt="Una fotografía especial de los dos">
+  <div class="eyebrow" style="margin-top:25px">Desde el 6 de junio de 2026</div>
+  <h2>Nuestra historia</h2>
+  <p>Desde aquel 6 de junio han pasado seis meses de conversaciones, aprendizajes y momentos que ya son parte de nosotros. Me emociona pensar en todo lo que aún podemos construir.</p>
+  <div class="timer">
+   <div class="unit"><strong id="dias">0</strong><span>Días</span></div>
+   <div class="unit"><strong id="horas">0</strong><span>Horas</span></div>
+   <div class="unit"><strong id="minutos">0</strong><span>Minutos</span></div>
+   <div class="unit"><strong id="segundos">0</strong><span>Segundos</span></div>
+  </div>
+  <p class="script" style="font-size:2.6rem;margin-top:26px;color:#d9edff">Y que sean muchos más. ♡</p>
+  <button class="btn" onclick="mostrarRegalo()">Hay algo más para ti 🎁</button>
+ </div>
+</section>
+
+<section id="regalo" style="display:none">
+ <div class="wrap glass fade">
+  <div class="eyebrow">Un detalle de cumpleaños</div>
+  <span class="gift-icon">🎁</span>
+  <h2 class="script" style="font-size:clamp(3rem,10vw,4.7rem)">Para que te consientas</h2>
+  <p>Quería darte algo que pudieras escoger a tu gusto. Ojalá este detalle te sirva para comprarte eso que tienes en mente o para regalarte un ratito de alegría.</p>
+  <div class="divider"></div>
+  <p>Más que el detalle en sí, quería encontrar una forma de hacerte llegar mi cariño y recordarte que hoy estoy celebrando contigo, incluso desde lejos.</p>
+  <p class="script" style="font-size:2.5rem;margin-top:20px;color:#d9edff">Feliz cumpleaños, mi niña. 🩵</p>
+  <!-- Personaliza aquí el medio de entrega del dinero antes de compartir la página. -->
+  <p class="small-note">Con todo mi cariño, hoy y en cada uno de nuestros días.</p>
+ </div>
+</section>
+</main>
+<footer>Hecho con cariño, para Chaila. 🩵</footer>
+<audio id="musica" loop preload="auto" autoplay><source src="musica.mp3" type="audio/mpeg"></audio>
+<script>
+const fotos=['foto1.jpg','foto2.jpg','foto3.jpg','foto4.jpg','foto5.jpg'];
+let indice=0;
+let intentoMusicaRealizado=false;
+function iniciarMusica(){
+ const audio=document.getElementById('musica');
+ audio.play().then(()=>{intentoMusicaRealizado=true;}).catch(()=>{});
+}
+function entrarAlRegalo(){
+ iniciarMusica();
+ document.getElementById('inicio').style.display='flex';
+ document.getElementById('inicio').scrollIntoView({behavior:'smooth'});
+}
+function abrirSorpresa(){
+ document.getElementById('mensaje').style.display='flex';
+ iniciarMusica();
+ document.getElementById('mensaje').scrollIntoView({behavior:'smooth'});
+ crearPetalos();
+}
+function mostrarGaleria(){document.getElementById('galeria').style.display='flex';document.getElementById('galeria').scrollIntoView({behavior:'smooth'});pintarFoto();}
+function mostrarMeses(){document.getElementById('meses').style.display='flex';document.getElementById('meses').scrollIntoView({behavior:'smooth'});}
+function mostrarRegalo(){document.getElementById('regalo').style.display='flex';document.getElementById('regalo').scrollIntoView({behavior:'smooth'});}
+function cambiarFoto(delta){indice=(indice+delta+fotos.length)%fotos.length;pintarFoto();}
+function pintarFoto(){document.getElementById('fotoCarrusel').src=fotos[indice];document.getElementById('puntos').innerHTML=fotos.map((_,i)=>`<span class="dot ${i===indice?'active':''}"></span>`).join('');}
+const inicio=new Date('2026-06-06T00:00:00-05:00');
+function actualizarContador(){let ms=Math.max(0,Date.now()-inicio.getTime());const d=Math.floor(ms/86400000);const h=Math.floor(ms/3600000)%24;const m=Math.floor(ms/60000)%60;const s=Math.floor(ms/1000)%60;for(const [id,v] of Object.entries({dias:d,horas:h,minutos:m,segundos:s}))document.getElementById(id).textContent=String(v).padStart(2,'0');}
+actualizarContador();setInterval(actualizarContador,1000);
+// Intento de reproducción al abrir la página. Algunos navegadores bloquean
+// el audio automático hasta que la persona interactúa con la página.
+window.addEventListener('DOMContentLoaded',iniciarMusica);
+document.addEventListener('click',iniciarMusica,{once:true});
+let petalosIniciados=false;
+function crearPetalos(){if(petalosIniciados)return;petalosIniciados=true;setInterval(()=>{const p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'✿':'❀';p.style.left=Math.random()*100+'vw';p.style.fontSize=(13+Math.random()*18)+'px';p.style.setProperty('--drift',(Math.random()*150-75)+'px');p.style.animationDuration=(7+Math.random()*6)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),14000);},650);}
+</script>
+</body>
+</html>
